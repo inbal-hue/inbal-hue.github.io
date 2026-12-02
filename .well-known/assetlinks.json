@@ -1,8 +1,1 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.zoozaa.score",
-    "sha256_cert_fingerprints": ["D3:13:9A:42:73:4C:9E:8C:0A:94:09:F1:BA:50:68:F2:02:6D:14:BF:09:91:9A:13:A3:6E:E1:BC:09:BA:96:76"]
-  }
-}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.zoozaa.score","sha256_cert_fingerprints":["D3:13:9A:42:73:4C:9E:8C:0A:94:09:F1:BA:50:68:F2:02:6D:14:BF:09:91:9A:13:A3:6E:E1:BC:09:BA:96:76","69:78:3A:4A:DD:EA:12:C4:B9:D4:52:A9:EB:F4:80:A7:0B:B0:00:9D:82:9F:A1:95:39:46:97:4B:82:B8:3E:2F"]}}]
