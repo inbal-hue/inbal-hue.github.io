@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.zoozaa.score",
+    "sha256_cert_fingerprints": ["D3:13:9A:42:73:4C:9E:8C:0A:94:09:F1:BA:50:68:F2:02:6D:14:BF:09:91:9A:13:A3:6E:E1:BC:09:BA:96:76"]
+  }
+}]
